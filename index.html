@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Salma Fanch</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        .contact-info {
+            margin-bottom: 20px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 1px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            border-left: 3px solid #3498db;
+        }
+        .skills-list, .hobbies-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-item, .hobby-item {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+        .languages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .language-item {
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-radius: 3px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Salma Fanch</h1>
+            <div class="contact-info">
+                <p><strong>Adresse:</strong> Al marinyine dhar lakhmisse – Fés</p>
+                <p><strong>Téléphone:</strong> +212 635-551983</p>
+                <p><strong>Email:</strong> fanchsalma@gmail.com</p>
+            </div>
+        </header>
+
+        <section id="education">
+            <h2>Éducation</h2>
+            <div class="education-item">
+                <h3>Licence fondamentales</h3>
+                <p>2025</p>
+            </div>
+            <div class="education-item">
+                <h3>Baccalauréat</h3>
+                <p>2020</p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Expérience Professionnelle</h2>
+            <div class="experience-item">
+                <h3>Travail au sein de Supermarché marjane</h3>
+                <p>Durée: 02 mois</p>
+            </div>
+            <div class="experience-item">
+                <h3>Travail au sein de bibliothèque EL Borj</h3>
+                <p>Durée: 03 mois</p>
+            </div>
+            <div class="experience-item">
+                <h3>Travail au sein de pâtisserie EL mamar</h3>
+                <p>Durée: 03 mois</p>
+            </div>
+        </section>
+
+        <section id="languages">
+            <h2>Langues</h2>
+            <div class="languages">
+                <div class="language-item">
+                    <strong>Arabe:</strong> Langue Maternelle
+                </div>
+                <div class="language-item">
+                    <strong>Française:</strong> Moyenne
+                </div>
+                <div class="language-item">
+                    <strong>Anglais:</strong> Moyenne
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Compétences</h2>
+            <div class="skills-list">
+                <span class="skill-item">Esprit d'équipe</span>
+                <span class="skill-item">Sens du Priorités</span>
+                <span class="skill-item">Evolution Certaine Mentalité de Création</span>
+                <span class="skill-item">Responsabilité</span>
+                <span class="skill-item">Polyvalent</span>
+                <span class="skill-item">Esprit Collectif</span>
+                <span class="skill-item">Capacité de Travail</span>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <h2>Loisirs</h2>
+            <div class="skills-list">
+                <span class="hobby-item">Voyage</span>
+                <span class="hobby-item">Sport</span>
+                <span class="hobby-item">Dessin</span>
+                <span class="hobby-item">Lecture</span>
+                <span class="hobby-item">Saisies les Données</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
